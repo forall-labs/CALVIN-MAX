@@ -8,3 +8,19 @@ year: 2026
 url: "https://forall-labs.github.io/CALVIN-MAX/"
 repository-code: "https://github.com/forall-labs/CALVIN-MAX"
 license: MIT
+identifiers:
+  - type: doi
+    value: "10.48550/arXiv.2611.31868"
+    description: "arXiv preprint"
+  - type: url
+    value: "https://arxiv.org/abs/2611.31868"
+preferred-citation:
+  type: article
+  title: "CALVIN-MAX: When Does a Mid-Execution Change Hurt a Robot Policy?"
+  authors:
+    - family-names: Pakdamansavoji
+      given-names: Sajjad
+  year: 2026
+  journal: "arXiv preprint arXiv:2611.31868"
+  doi: "10.48550/arXiv.2611.31868"
+  url: "https://arxiv.org/abs/2611.31868"

@@ -8,7 +8,7 @@
 Forall Labs
 
 [![Project page](https://img.shields.io/badge/Project-page-0072B2.svg)](https://forall-labs.github.io/CALVIN-MAX/)
-[![Paper](https://img.shields.io/badge/Paper-coming%20soon-lightgray.svg)](#citation)
+[![arXiv](https://img.shields.io/badge/arXiv-2611.31868-b31b1b.svg)](https://arxiv.org/abs/2611.31868)
 [![License: MIT](https://img.shields.io/badge/License-MIT-lightgray.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-3776AB.svg)](https://www.python.org/)
 
@@ -148,10 +148,13 @@ website/           the project page (GitHub Pages)
 
 ```bibtex
 @misc{pakdamansavoji2026calvinmax,
-  title        = {{CALVIN-MAX}: When Does a Mid-Execution Change Hurt a Robot Policy?},
-  author       = {Pakdamansavoji, Sajjad},
-  year         = {2026},
-  howpublished = {\url{https://github.com/forall-labs/CALVIN-MAX}}
+  title         = {{CALVIN-MAX}: When Does a Mid-Execution Change Hurt a Robot Policy?},
+  author        = {Pakdamansavoji, Sajjad},
+  year          = {2026},
+  eprint        = {2611.31868},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.RO},
+  url           = {https://arxiv.org/abs/2611.31868}
 }
 ```
 
