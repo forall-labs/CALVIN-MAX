@@ -10,6 +10,7 @@ Forall Labs
 [![Project page](https://img.shields.io/badge/Project-page-0072B2.svg)](https://forall-labs.github.io/CALVIN-MAX/)
 [![arXiv](https://img.shields.io/badge/arXiv-2611.31868-b31b1b.svg)](https://arxiv.org/abs/2611.31868)
 [![Data](https://img.shields.io/badge/%F0%9F%A4%97%20Data-CALVIN--MAX-FFD21E.svg)](https://huggingface.co/datasets/savoji/CALVIN-MAX)
+[![Demo](https://img.shields.io/badge/%F0%9F%A4%97%20Demo-Space-FF9D00.svg)](https://huggingface.co/spaces/savoji/CALVIN-MAX-demo)
 [![License: MIT](https://img.shields.io/badge/License-MIT-lightgray.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-3776AB.svg)](https://www.python.org/)
 
@@ -120,6 +121,8 @@ intervals. Held-out cases, per policy and for all ten together.</sub>
 
 More figures, an interactive per-policy explorer and a Base / Pre / Mid frame viewer are on the
 [project page](https://forall-labs.github.io/CALVIN-MAX/).
+The [demo Space](https://huggingface.co/spaces/savoji/CALVIN-MAX-demo) replays any case of the ten policies in the live simulator and runs five of
+them (FLOWER, MoDE, X-VLA, Seer-Large, UniVLA) live on a GPU.
 
 The analysis outputs behind every reported number, for all ten policies, are in
 [`results/analysis/`](results/analysis/); `website/tools/explorer_data.py` shows how the page's
